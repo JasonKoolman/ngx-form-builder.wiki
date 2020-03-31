@@ -1,3 +1,11 @@
-- [Introduction](https://github.com/Jasonkoolman/ngx-form-builder/wiki/Introduction)
+- [Introduction](Introduction)
 - [Field Types](Field%20Types)
-  - Test
+  - Input
+  - Textarea
+  - Select
+  - Radio
+  - Checkbox
+  - MultiCheckbox
+  - Group
+  - Array
+  - Custom

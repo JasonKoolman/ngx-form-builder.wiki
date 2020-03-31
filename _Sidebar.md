@@ -1,3 +1,3 @@
 - [Introduction](https://github.com/Jasonkoolman/ngx-form-builder/wiki/Introduction)
-- [Field Types](/Field%20Types)
+- [Field Types](Jasonkoolman/ngx-form-builder/wiki/Field%20Types)
   - Test
